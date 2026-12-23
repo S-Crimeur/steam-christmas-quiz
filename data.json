@@ -1,0 +1,1710 @@
+{
+  "intro": [
+    "Youri, ta liste Steam est sympa, mais très longue. Et comme tu as bon goût, c'est difficile décider pour toi... Alors, j'ai choisi un entre deux, où tu vas choisir mais sans savoir lequel des jeux je vais t'offrir. C'est clair, non ?",
+    "Ah oui, lis les questions et réponses à voix haute, ce sera plus drôle ;)"
+  ],
+  "games": [
+    {
+      "name": "The Witcher 3: Wild Hunt Remastered",
+      "apps": [
+        292030
+      ],
+      "description": "Des quêtes, des monstres et un immense univers fantastique à parcourir."
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "apps": [
+        1091500
+      ],
+      "description": "Night City, des choix et une aventure futuriste explosive."
+    },
+    {
+      "name": "Battlefield 6",
+      "apps": [
+        2807960
+      ],
+      "description": "Des affrontements à grande échelle et du jeu en escouade."
+    },
+    {
+      "name": "Subnautica 2",
+      "apps": [
+        1962700
+      ],
+      "description": "Un monde sous-marin à explorer, seul ou en coopération."
+    },
+    {
+      "name": "Hogwarts Legacy",
+      "apps": [
+        990080
+      ],
+      "description": "Magie, secrets et exploration du monde des sorciers."
+    },
+    {
+      "name": "Valheim",
+      "apps": [
+        892970
+      ],
+      "description": "Exploration, survie et construction dans un monde inspiré des mythes nordiques."
+    },
+    {
+      "name": "It Takes Two",
+      "apps": [
+        1426210
+      ],
+      "description": "Une aventure à deux, pleine de situations improbables et de défis."
+    },
+    {
+      "name": "BioShock 1 + 2 Remastered",
+      "apps": [
+        409710,
+        409720
+      ],
+      "description": "Deux aventures dystopiques au cœur de la cité sous-marine de Rapture."
+    },
+    {
+      "name": "Control Ultimate Edition",
+      "apps": [
+        870780
+      ],
+      "description": "Des pouvoirs surnaturels et un bâtiment rempli de mystères."
+    },
+    {
+      "name": "The Forest",
+      "apps": [
+        242760
+      ],
+      "description": "Survivre, construire et explorer dans une forêt inquiétante."
+    },
+    {
+      "name": "PEAK",
+      "apps": [
+        3527290
+      ],
+      "description": "Une ascension coopérative où les imprévus font partie du plaisir."
+    },
+    {
+      "name": "Resident Evil 4",
+      "apps": [
+        2050650
+      ],
+      "description": "Action, tension et gestion des ressources dans une aventure horrifique."
+    },
+    {
+      "name": "Kingdom Come: Deliverance II",
+      "apps": [
+        1771300
+      ],
+      "description": "Une aventure médiévale immersive, entre réalisme, combats et quêtes."
+    },
+    {
+      "name": "The Last of Us Part I",
+      "apps": [
+        1888930
+      ],
+      "description": "Une aventure narrative intense dans un monde dévasté."
+    },
+    {
+      "name": "God of War",
+      "apps": [
+        1593500
+      ],
+      "description": "Une épopée mythologique mêlant combats et histoire."
+    },
+    {
+      "name": "ARC Raiders",
+      "apps": [
+        1808500
+      ],
+      "description": "Des expéditions tendues, du loot et des décisions risquées."
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "text": "Tu pars en vacances, ton choix se porte sur :",
+      "coefficient": 0.5,
+      "answers": [
+        {
+          "text": "Une plage en vacances All-in",
+          "id": "Q1R1",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            1.0
+          ]
+        },
+        {
+          "text": "Un road-trip",
+          "id": "Q1R2",
+          "scores": [
+            5.0,
+            5.0,
+            0,
+            5.0,
+            3.0,
+            3.0,
+            0,
+            1.0,
+            1.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            3.0,
+            0
+          ]
+        },
+        {
+          "text": "Un city-trip",
+          "id": "Q1R3",
+          "scores": [
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            3.0,
+            5,
+            5.0,
+            3.0,
+            3.0,
+            5.0,
+            0,
+            5.0,
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "text": "Tente et sac à dos",
+          "id": "Q1R4",
+          "scores": [
+            3.0,
+            1.0,
+            0,
+            3.0,
+            1.0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            3.0,
+            1.0,
+            3.0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "text": "C'est quoi ton mood pour jouer pour l'instant ?",
+      "coefficient": 1.5,
+      "answers": [
+        {
+          "text": "En solo, j'ai la paix comme ça",
+          "id": "Q2R1",
+          "scores": [
+            5.0,
+            5.0,
+            0,
+            5.0,
+            5.0,
+            0,
+            -3.0,
+            5.0,
+            5.0,
+            0,
+            0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            0
+          ]
+        },
+        {
+          "text": "Avec Emeu, je suis sûr qu'elle en a envie",
+          "id": "Q2R2",
+          "scores": [
+            0,
+            0,
+            1.0,
+            3.0,
+            0,
+            3.0,
+            5.0,
+            0,
+            0,
+            3.0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            1.0
+          ]
+        },
+        {
+          "text": "En groupe de potes, je vais les carry",
+          "id": "Q2R3",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            3.0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            5.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "text": "Choisis ta bande-son",
+      "coefficient": 1.5,
+      "answers": [
+        {
+          "text": "CLING, SLASH, « bruit de décapitation »",
+          "id": "Q3R3",
+          "scores": [
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            1.0,
+            0,
+            1.0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0
+          ]
+        },
+        {
+          "text": "Toc-toc-toc, CRACK, tac-tac-tac, CA-CHING",
+          "id": "Q3R4",
+          "scores": [
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            1.0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            1.0,
+            3.0
+          ]
+        },
+        {
+          "text": "PEW-PEW, RATATATA, BOOOOOOOM",
+          "id": "Q3R5",
+          "scores": [
+            1.0,
+            5.0,
+            5.0,
+            1.0,
+            3.0,
+            0,
+            0,
+            5.0,
+            5.0,
+            0,
+            0,
+            5.0,
+            0,
+            3.0,
+            0,
+            5.0
+          ]
+        },
+        {
+          "text": "« Insultes d'ado de 14 ans (et elles sont ringardes) »",
+          "id": "Q3R6",
+          "scores": [
+            0,
+            0,
+            5.0,
+            1.0,
+            0,
+            1.0,
+            3.0,
+            0,
+            0,
+            5.0,
+            5.0,
+            1.0,
+            0,
+            0,
+            0,
+            5.0
+          ]
+        },
+        {
+          "text": "Le thème du Rohan (le seigneur des anneaux pour les incultes)",
+          "id": "Q3R7",
+          "scores": [
+            5.0,
+            3.0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            3.0,
+            3.0,
+            0
+          ]
+        },
+        {
+          "text": "Le bruit, c'est dangereux, Bismilla c'est les ténèbres",
+          "id": "Q3R8",
+          "scores": [
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            3.0,
+            5.0,
+            1.0,
+            0,
+            5.0,
+            0,
+            3.0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Des violons. Beaucoup de violons. Non, je pleure pas ...",
+          "id": "Q3R9",
+          "scores": [
+            3.0,
+            3.0,
+            0,
+            0,
+            3.0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1.0,
+            5.0,
+            1.0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "text": "On est à l'hiver, c'est le moment d'allumer la téloche : choisis entre :",
+      "coefficient": 1.0,
+      "answers": [
+        {
+          "text": "Documentaire, j'ai besoin de m'instruire",
+          "id": "Q4R1",
+          "scores": [
+            1.0,
+            1.0,
+            0,
+            5.0,
+            1.0,
+            3.0,
+            3.0,
+            0,
+            3.0,
+            3.0,
+            0,
+            1.0,
+            5.0,
+            1.0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Horreur, Halloween n'était qu'il y a deux mois seulement",
+          "id": "Q4R2",
+          "scores": [
+            1.0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            3.0,
+            3.0,
+            3.0,
+            0,
+            5.0,
+            0,
+            3.0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "T'sais quoi, j'ai le temps, je vais me remater les Harry Potter",
+          "id": "Q4R3",
+          "scores": [
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            1.0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            3.0,
+            0
+          ]
+        },
+        {
+          "text": "Je déconnecte, je me mets un film de musclés",
+          "id": "Q4R4",
+          "scores": [
+            0,
+            3.0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            3.0,
+            5.0
+          ]
+        },
+        {
+          "text": "Une p'tit épisode de Black Mirror ?",
+          "id": "Q4R5",
+          "scores": [
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            1.0,
+            5.0,
+            5.0,
+            1.0,
+            0,
+            3.0,
+            0,
+            5.0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "Ou Stranger Things plutôt ?",
+          "id": "Q4R6",
+          "scores": [
+            1.0,
+            0,
+            0,
+            1.0,
+            3.0,
+            2.0,
+            0,
+            0,
+            5.0,
+            3.0,
+            0,
+            1.0,
+            0,
+            3.0,
+            1.0,
+            0
+          ]
+        },
+        {
+          "text": "J'ai toujours pas regardé Kaamelott en fait !",
+          "id": "Q4R7",
+          "scores": [
+            1.0,
+            0,
+            3.0,
+            0,
+            0,
+            1.0,
+            3.0,
+            0,
+            0,
+            1.0,
+            5.0,
+            0,
+            2.0,
+            0,
+            0,
+            1.0
+          ]
+        },
+        {
+          "text": "Un petit Pixar, ça fait longtemps",
+          "id": "Q4R8",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            1.0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            1.0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "text": "Ton planning a l'air de quoi pour l'instant ?",
+      "coefficient": 0.5,
+      "answers": [
+        {
+          "text": "Mon planning est plus chargé que De Wever (pre-démission)",
+          "id": "Q5R1",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "Je suis occupé, mais ça va, j'ai mes soirées",
+          "id": "Q5R2",
+          "scores": [
+            3.0,
+            1.0,
+            3.0,
+            1.0,
+            1.0,
+            3.0,
+            5.0,
+            3.0,
+            3.0,
+            5.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "text": "Fleeeeeeemmeuuuuuuh (j'ai full temps)",
+          "id": "Q5R3",
+          "scores": [
+            5.0,
+            5.0,
+            0,
+            5.0,
+            5.0,
+            3.0,
+            1.0,
+            3.0,
+            3.0,
+            1.0,
+            0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "text": "Pour quelle raison serais-tu encore sur ton PC a 2h du mat' ?",
+      "coefficient": 1.5,
+      "answers": [
+        {
+          "text": "Je peux pas m'arrêter là, j'ai besoin de savoir la suite",
+          "id": "Q6R1",
+          "scores": [
+            5.0,
+            5.0,
+            0,
+            0,
+            3.0,
+            0,
+            5.0,
+            0,
+            3.0,
+            0,
+            0,
+            1.0,
+            3.0,
+            5.0,
+            3.0,
+            0
+          ]
+        },
+        {
+          "text": "Il me reste une quête à rendre/j'arrive bientôt à la prochaine ville",
+          "id": "Q6R2",
+          "scores": [
+            2.0,
+            3.0,
+            0,
+            5.0,
+            3.0,
+            1.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Je peux pas finir sur une défaite !",
+          "id": "Q6R3",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            1.0,
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "text": "Mon mur est pas droit",
+          "id": "Q6R4",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            1.0,
+            1.0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "J'ai pas encore rétamer le boss du chapitre",
+          "id": "Q6R5",
+          "scores": [
+            1.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            3.0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "text": "Ce boss a l'air chaud non ? Ca fait une heure que t'es dessus...",
+      "coefficient": 1.0,
+      "answers": [
+        {
+          "text": "Mais c'est mes coéquipiers, ils font de la merde",
+          "id": "Q7R1",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            5.0,
+            5.0,
+            0,
+            0,
+            5.0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            5.0
+          ]
+        },
+        {
+          "text": "Ouais, non Alt-F4, merci, bonsoir",
+          "id": "Q7R2",
+          "scores": [
+            1.0,
+            1.0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            1.0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            1.0,
+            0
+          ]
+        },
+        {
+          "text": "Je vais mettre en mode facile (BOOOOOOUH)",
+          "id": "Q7R3",
+          "scores": [
+            1.0,
+            3.0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            3.0,
+            3.0,
+            0,
+            0,
+            3.0,
+            3.0,
+            3.0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Attends, je vais me prendre d'autres items",
+          "id": "Q7R4",
+          "scores": [
+            3.0,
+            3.0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            3.0,
+            3.0,
+            0,
+            0,
+            3.0,
+            0,
+            5.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "text": "Nan, mais j'avais pas compris, là ça va le faire",
+          "id": "Q7R5",
+          "scores": [
+            3.0,
+            1.0,
+            0,
+            5.0,
+            0,
+            1.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            1.0,
+            5.0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "text": "Si c'est pour jouer avec tes potes, tu choisis quoi ?",
+      "coefficient": 1.0,
+      "answers": [
+        {
+          "text": "Le riiiiiiire",
+          "id": "Q8R1",
+          "scores": [
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            1.0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "On se paume, et puis on improvise",
+          "id": "Q8R2",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "Nan mais je les éclate en fait",
+          "id": "Q8R3",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "Soirée IKEA – mais c'est pas moi qui tiens le plan",
+          "id": "Q8R4",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            5.0,
+            1.0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "En fait, si je tiens le plan (I'm the captain now)",
+          "id": "Q8R5",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            3.0,
+            0,
+            0,
+            0,
+            1.0,
+            0,
+            0,
+            0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "En fait, impossible de se mettre d'accord sur l'agenda",
+          "id": "Q8R6",
+          "scores": [
+            0,
+            0,
+            -3.0,
+            0,
+            0,
+            -3.0,
+            -3.0,
+            0,
+            0,
+            -3.0,
+            -3.0,
+            0,
+            0,
+            0,
+            0,
+            -3.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "text": "C'est quoi ta première action dans le jeu ?",
+      "coefficient": 1.5,
+      "answers": [
+        {
+          "text": "Oh, un PNJ avec une quête",
+          "id": "Q9R1",
+          "scores": [
+            5.0,
+            3.0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "text": "Un chemin dans les bois, let's go !",
+          "id": "Q9R2",
+          "scores": [
+            3.0,
+            0,
+            0,
+            3.0,
+            3.0,
+            0,
+            1.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            3.0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Attends, je vois du loot !",
+          "id": "Q9R3",
+          "scores": [
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            3.0,
+            0,
+            3.0,
+            0,
+            3.0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0,
+            5.0
+          ]
+        },
+        {
+          "text": "Et là, c'est ma base (avec un petit géranium)",
+          "id": "Q9R4",
+          "scores": [
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Un mob, j'me le fais!",
+          "id": "Q9R5",
+          "scores": [
+            0,
+            5.0,
+            5.0,
+            0,
+            3.0,
+            0,
+            0,
+            5.0,
+            3.0,
+            0,
+            0,
+            3.0,
+            0,
+            3.0,
+            5.0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "text": "Lore ou pas lore ?",
+      "coefficient": 1.0,
+      "answers": [
+        {
+          "text": "Y a du lore ? Je peux skip ?",
+          "id": "Q10R1",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "Si c'est drôle, pourquoi pas ?",
+          "id": "Q10R2",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Ouais, mais je veux jouer entre les dialogues, stp",
+          "id": "Q10R3",
+          "scores": [
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            5.0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Raconte-moi une bonne histoire, mais m'oblige pas à lire Wikipédia pour la comprendre.",
+          "id": "Q10R4",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0
+          ]
+        },
+        {
+          "text": "Mec, ce jeu, je le platine jusqu'au dernier journal",
+          "id": "Q10R5",
+          "scores": [
+            5.0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Je peux pas, je suis allergique",
+          "id": "Q10R6",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "text": "T'as trouvé un coffre dans un donjon. Tu fais quoi ?",
+      "coefficient": 1.0,
+      "answers": [
+        {
+          "text": "J'ouvre, évidemment. J'ai vu un item sympa à acheter",
+          "id": "Q11R1",
+          "scores": [
+            5.0,
+            5.0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            1.0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0
+          ]
+        },
+        {
+          "text": "Attends, je vérifie combien de munitions il me reste.",
+          "id": "Q11R2",
+          "scores": [
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Je demande à un pote de passer devant. Par solidarité.",
+          "id": "Q11R3",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            5.0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "Je suis déjà bien chargé, je rentre avant de tout perdre.",
+          "id": "Q11R4",
+          "scores": [
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0
+          ]
+        },
+        {
+          "text": "Mais pourquoi y a un coffre ici ? C'est quoi l'embrouille encore ?",
+          "id": "Q11R5",
+          "scores": [
+            3.0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            3.0,
+            5.0,
+            0,
+            0,
+            3.0,
+            0,
+            3.0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "text": "Tu viens de finir ta session. Qu'est-ce que tu raconterais le lendemain à Emeline?",
+      "coefficient": 1.5,
+      "answers": [
+        {
+          "text": "Cette fin de chapitre... J'étais pas prêt.",
+          "id": "Q12R1",
+          "scores": [
+            5.0,
+            5.0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            1.0,
+            0,
+            0,
+            0,
+            3.0,
+            3.0,
+            5.0,
+            3.0,
+            0
+          ]
+        },
+        {
+          "text": "Attends, je te montre le screenshot, c'était magnifique.",
+          "id": "Q12R2",
+          "scores": [
+            3.0,
+            0,
+            0,
+            5.0,
+            5.0,
+            0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            0,
+            5.0,
+            0
+          ]
+        },
+        {
+          "text": "Alors, j'avais un plan à la base...",
+          "id": "Q12R3",
+          "scores": [
+            0,
+            0,
+            1.0,
+            1.0,
+            0,
+            3.0,
+            5.0,
+            0,
+            0,
+            3.0,
+            5.0,
+            1.0,
+            0,
+            0,
+            0,
+            5.0
+          ]
+        },
+        {
+          "text": "T'aurais vu le carnage que j'ai fait !",
+          "id": "Q12R4",
+          "scores": [
+            0,
+            3.0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            3.0,
+            0,
+            0,
+            5.0,
+            0,
+            3.0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Je comprends pas ce qui s'est passé, mais j'ai une théorie.",
+          "id": "Q12R5",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3.0,
+            5.0,
+            0,
+            1.0,
+            0,
+            0,
+            1.0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Je vais te montrer ce que j'ai terminé,",
+          "id": "Q12R6",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            3.0,
+            0,
+            0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "text": "En vrai, à part un jeu, qu'est-ce qui tente ? Parce que là, j'ai plus d'idées, et le père Noël non plus...",
+      "coefficient": 1.0,
+      "answers": [
+        {
+          "text": "Nan mais en fait, un bongo pour un voyage, pourquoi pas ?",
+          "id": "Q13R1",
+          "scores": [
+            5.0,
+            3.0,
+            0,
+            0,
+            1.0,
+            3.0,
+            0,
+            3.0,
+            0,
+            1.0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0
+          ]
+        },
+        {
+          "text": "J'ai pété ma foreuse avec les travaux de l'immeuble en fait...",
+          "id": "Q13R2",
+          "scores": [
+            0,
+            0,
+            0,
+            5.0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            5.0,
+            3.0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "text": "Un petit billet cinéma, ça fait plaisir",
+          "id": "Q13R3",
+          "scores": [
+            5.0,
+            5.0,
+            3.0,
+            0,
+            5.0,
+            0,
+            3.0,
+            5.0,
+            3.0,
+            0,
+            0,
+            5.0,
+            0,
+            3.0,
+            3.0,
+            0
+          ]
+        },
+        {
+          "text": "Un escape game, peut-être ?",
+          "id": "Q13R4",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            1.0,
+            0,
+            5.0,
+            3.0,
+            5.0,
+            1.0,
+            5.0,
+            3.0,
+            3.0,
+            5.0,
+            0,
+            3.0
+          ]
+        },
+        {
+          "text": "En vrai, les skins de Read Dead Redemption sont pas dégueux",
+          "id": "Q13R5",
+          "scores": [
+            0,
+            0,
+            5.0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5.0
+          ]
+        }
+      ]
+    }
+  ]
+}
